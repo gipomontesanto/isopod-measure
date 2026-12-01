@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Isopod Measure: a browser-based tool for measuring cephalothorax width in terrestrial isopods from calibrated photographs"
+version: 1.0.0
+date-released: 2026-12-01
+type: software
+license: MIT
+authors:
+  - family-names: Montesanto
+    given-names: Giuseppe
+    orcid: "https://orcid.org/0000-0001-8946-1185"
+    affiliation: "Museum of Natural History, University of Pisa, Italy"
+    email: giuseppe.montesanto@unipi.it
+keywords:
+  - Isopoda
+  - Oniscidea
+  - morphometrics
+  - image analysis
+  - web application
+  - body size
+# After the first release is archived on Zenodo, add:
+# doi: 10.5281/zenodo.XXXXXXX
+# repository-code: "https://github.com/<user>/isopod-measure"
