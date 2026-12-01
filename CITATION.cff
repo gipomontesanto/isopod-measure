@@ -18,6 +18,4 @@ keywords:
   - image analysis
   - web application
   - body size
-# After the first release is archived on Zenodo, add:
-# doi: 10.5281/zenodo.XXXXXXX
 # repository-code: "https://github.com/<user>/isopod-measure"
